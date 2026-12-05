@@ -7,7 +7,7 @@
 <meta name="description" content="Explora el catálogo de El Toque y realiza tu pedido por QR.">
 <title>El Toque · Catálogo</title>
 <link rel="icon" href="../icons/logo-transparent.svg">
-<link rel="stylesheet" href="./catalog.css?v=12">
+<link rel="stylesheet" href="./catalog.css?v=13">
 </head>
 <body>
 <header class="brand-header">
@@ -79,9 +79,16 @@
   <button id="backFromTrackingBtn" class="back-button" type="button">← Volver al catálogo</button>
   <p class="eyebrow">SEGUIMIENTO PRIVADO</p><h1>Estado de tu pedido</h1><div id="trackingContent"></div>
 </section>
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<section id="productDetailModal" class="product-detail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detailProductName">
+  <div class="product-detail-backdrop" data-detail-close></div><div class="product-detail-panel">
+    <button type="button" class="product-detail-close" data-detail-close aria-label="Cerrar detalles">×</button>
+    <img id="detailProductImage" class="product-detail-image" src="../icons/icon-192.png" alt="">
+    <div class="product-detail-copy"><p class="eyebrow">DETALLES DEL PRODUCTO · EL TOQUE</p><h2 id="detailProductName"></h2>
+      <p id="detailProductDescription" class="product-detail-description"></p><strong id="detailProductPrice" class="product-detail-price"></strong>
+      <p id="detailProductAvailability" class="product-detail-availability"></p><button id="detailAddButton" class="product-detail-add" type="button">Añadir al pedido</button>
+    </div></div></section><div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="../config.js"></script>
-<script src="./catalog.js?v=12"></script>
+<script src="./catalog.js?v=13"></script>
 </body>
 </html>
