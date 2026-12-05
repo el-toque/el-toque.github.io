@@ -136,3 +136,20 @@ body{background:#0b0c0e;color:#f2eee5}
 .offer-image-wrap{height:150px;background:#242321}
 .offer-image-wrap>img{display:block;width:100%;height:100%;object-fit:cover}
 .cart-quantity-badge{position:absolute;right:9px;bottom:9px;z-index:3;display:grid;place-items:center;min-width:32px;height:32px;padding:0 8px;border:2px solid #f5dfaa;border-radius:999px;background:#e6b64f;color:#17130b;font-size:15px;font-weight:950;line-height:1;box-shadow:0 3px 12px #0009;pointer-events:none}
+
+/* Ficha de producto El Toque: negro, marfil y dorado. */
+.product-image-wrap img[data-product-detail],.offer-image-wrap img[data-product-detail]{cursor:zoom-in}
+.product-detail-modal{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;padding:18px;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+.product-detail-modal.is-open{display:flex}.product-detail-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(5px)}
+.product-detail-panel{position:relative;z-index:1;width:min(100%,520px);max-height:min(90dvh,780px);overflow:auto;background:#111214;border:1px solid #80642e;border-radius:22px;box-shadow:0 24px 80px #000b;color:#f4eee2;animation:detailEnter .22s ease-out}
+.product-detail-close{position:absolute;top:12px;right:12px;z-index:2;width:42px;height:42px;border:1px solid #d2ad60;border-radius:50%;background:#101113ef;color:#f2c968;font-size:28px;line-height:1;cursor:pointer}
+.product-detail-image{display:block;width:100%;max-height:48dvh;min-height:210px;object-fit:contain;background:#090a0b}
+.product-detail-copy{padding:22px}.product-detail-copy .eyebrow{color:#d6ad55;letter-spacing:1.5px;font-size:10px;font-weight:800}
+.product-detail-copy h2{margin:8px 0 10px;color:#fff8e9;font-size:clamp(22px,5vw,30px);line-height:1.15}
+.product-detail-description{margin:0 0 18px;color:#c7c0b3;line-height:1.6;white-space:pre-line}
+.product-detail-price{display:block;color:#f0c45d;font-size:25px;margin:0 0 8px}.product-detail-availability{color:#d6ad55;font-size:13px;margin:0 0 16px}.product-detail-availability.is-unavailable{color:#e0a18d}
+.product-detail-add{width:100%;min-height:48px;border:1px solid #d7a943;border-radius:12px;background:linear-gradient(110deg,#c99a3b,#f0c45d);color:#17130b;font-weight:850;cursor:pointer}.product-detail-add[hidden]{display:none}
+body.detail-modal-open{overflow:hidden}
+@keyframes detailEnter{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(min-width:700px){.product-detail-panel{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.product-detail-image{height:100%;max-height:560px;min-height:360px}.product-detail-copy{align-self:center;padding:28px}}
+@media(prefers-reduced-motion:reduce){.product-detail-panel{animation:none}}
