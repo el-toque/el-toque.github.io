@@ -7,10 +7,10 @@
 <meta name="description" content="Compra en línea en El Toque. Consulta productos y envía tu pedido por WhatsApp.">
 <title>Tienda en línea | El Toque</title>
 <link rel="icon" href="../icons/favicon-32.png">
-<link rel="stylesheet" href="./store.css?v=117">
+<link rel="stylesheet" href="./store.css?v=118">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="../config.js?v=52"></script>
-<script defer src="./store.js?v=27"></script>
+<script defer src="./store.js?v=28"></script>
 </head>
 <body>
 <header class="top">
@@ -76,6 +76,13 @@
 </main>
 <button type="button" id="openCart" class="view-cart" hidden style="display:none!important" aria-hidden="true" tabindex="-1"><span class="view-cart-summary"><span class="view-cart-count"><b id="bottomCount">0</b><span id="bottomCountWord">pedidos</span></span><strong id="bottomTotal">0,00 CUP</strong></span><span class="view-cart-label">Ver mi pedido</span></button>
 <footer><img src="../icons/logo-transparent.svg" alt=""><span>EL TOQUE · Una experiencia de compra más sencilla</span></footer>
-<div id="toast" class="toast" role="status"></div>
+<section id="productDetailModal" class="product-detail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detailProductName">
+  <div class="product-detail-backdrop" data-detail-close></div><div class="product-detail-panel">
+    <button type="button" class="product-detail-close" data-detail-close aria-label="Cerrar detalles">×</button>
+    <img id="detailProductImage" class="product-detail-image" src="../icons/icon-192.png" alt="">
+    <div class="product-detail-copy"><p class="eyebrow">DETALLES DEL PRODUCTO · EL TOQUE</p><h2 id="detailProductName"></h2>
+      <p id="detailProductDescription" class="product-detail-description"></p><strong id="detailProductPrice" class="product-detail-price"></strong>
+      <p id="detailProductAvailability" class="product-detail-availability"></p><button id="detailAddButton" class="product-detail-add" type="button">Agregar al pedido</button>
+    </div></div></section><div id="toast" class="toast" role="status"></div>
 </body>
 </html>
